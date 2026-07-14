@@ -1,0 +1,99 @@
+import{a as e}from"./rolldown-runtime-CNC7AqOf.js";import{t}from"./chevron-right-CtBvKoYM.js";import{t as n}from"./StatCard-C3-ztaHr.js";import{t as r}from"./ruler-BncuUInW.js";import{t as i}from"./trash-2-Bjfq-Qek.js";import{B as a,M as o,O as s,P as c,Q as l,i as u,k as d,nt as f,r as p,t as m,tt as h,z as g}from"./index-CbWKWyqu.js";import{n as _}from"./db-BDq1MLyj.js";import{t as v}from"./Card--DK6O0ow.js";import{t as y}from"./Modal-BTgyM7a0.js";import{r as b,t as x}from"./Input-DoOjTf9k.js";import{r as S}from"./Controls-B0ROoiq5.js";var C=g(`file-braces`,[[`path`,{d:`M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z`,key:`1oefj6`}],[`path`,{d:`M14 2v5a1 1 0 0 0 1 1h5`,key:`wfsgrz`}],[`path`,{d:`M10 12a1 1 0 0 0-1 1v1a1 1 0 0 1-1 1 1 1 0 0 1 1 1v1a1 1 0 0 0 1 1`,key:`1oajmo`}],[`path`,{d:`M14 18a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1 1 1 0 0 1-1-1v-1a1 1 0 0 0-1-1`,key:`mpwhp6`}]]),w=g(`file-text`,[[`path`,{d:`M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z`,key:`1oefj6`}],[`path`,{d:`M14 2v5a1 1 0 0 0 1 1h5`,key:`wfsgrz`}],[`path`,{d:`M10 9H8`,key:`b1mrlr`}],[`path`,{d:`M16 13H8`,key:`t4e002`}],[`path`,{d:`M16 17H8`,key:`z1uh3a`}]]),T=g(`monitor`,[[`rect`,{width:`20`,height:`14`,x:`2`,y:`3`,rx:`2`,key:`48i651`}],[`line`,{x1:`8`,x2:`16`,y1:`21`,y2:`21`,key:`1svkeh`}],[`line`,{x1:`12`,x2:`12`,y1:`17`,y2:`21`,key:`vw1qmm`}]]),E=g(`palette`,[[`path`,{d:`M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z`,key:`e79jfc`}],[`circle`,{cx:`13.5`,cy:`6.5`,r:`.5`,fill:`currentColor`,key:`1okk4w`}],[`circle`,{cx:`17.5`,cy:`10.5`,r:`.5`,fill:`currentColor`,key:`f64h9f`}],[`circle`,{cx:`6.5`,cy:`12.5`,r:`.5`,fill:`currentColor`,key:`qy21gx`}],[`circle`,{cx:`8.5`,cy:`7.5`,r:`.5`,fill:`currentColor`,key:`fotxhn`}]]),D=g(`shield`,[[`path`,{d:`M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z`,key:`oel41y`}]]),O=g(`sun`,[[`circle`,{cx:`12`,cy:`12`,r:`4`,key:`4exip2`}],[`path`,{d:`M12 2v2`,key:`tus03m`}],[`path`,{d:`M12 20v2`,key:`1lh1kg`}],[`path`,{d:`m4.93 4.93 1.41 1.41`,key:`149t6j`}],[`path`,{d:`m17.66 17.66 1.41 1.41`,key:`ptbguv`}],[`path`,{d:`M2 12h2`,key:`1t8f8n`}],[`path`,{d:`M20 12h2`,key:`1q8mjw`}],[`path`,{d:`m6.34 17.66-1.41 1.41`,key:`1m8zz5`}],[`path`,{d:`m19.07 4.93-1.41 1.41`,key:`1shlcs`}]]),k=g(`table-2`,[[`path`,{d:`M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18`,key:`gugj83`}]]),A=e(f(),1);async function j(){let[e,t,n,r,i,a,o,s,c]=await Promise.all([_.users.toArray(),_.workouts.toArray(),_.nutritionLogs.toArray(),_.weightLogs.toArray(),_.measurements.toArray(),_.habitLogs.toArray(),_.recoveryLogs.toArray(),_.habits.toArray(),_.challenges.toArray()]),l={exportedAt:new Date().toISOString(),version:`1.0`,data:{users:e,workouts:t,nutritionLogs:n,weightLogs:r,measurements:i,habitLogs:a,recoveryLogs:o,habits:s,challenges:c}};R(JSON.stringify(l,null,2),`liftos-backup-${I()}.json`,`application/json`)}async function M(){let e=await _.workouts.toArray(),t=[[`Date`,`Workout`,`Exercise`,`Set Type`,`Weight (kg)`,`Reps`,`RPE`,`Volume (kg)`,`Duration (min)`,`PR`]];e.forEach(e=>{let n=e.durationSec?Math.round(e.durationSec/60):``;e.exercises.forEach(r=>{r.sets.forEach(i=>{t.push([e.date,e.name,r.exerciseName,i.type,i.weightKg?.toString()??``,i.reps?.toString()??``,i.rpe?.toString()??``,i.weightKg&&i.reps?String(i.weightKg*i.reps):``,String(n),i.isPR?`YES`:``])})})}),R(t.map(e=>e.map(e=>`"${e.replace(/"/g,`""`)}"`).join(`,`)).join(`
+`),`liftos-workouts-${I()}.csv`,`text/csv`)}async function N(){let e=await _.nutritionLogs.toArray(),t=[[`Date`,`Meal`,`Food`,`Grams`,`Calories`,`Protein (g)`,`Carbs (g)`,`Fat (g)`,`Fiber (g)`,`Water (ml)`]];e.forEach(e=>{Object.entries(e.meals).forEach(([n,r])=>{r.forEach(r=>{t.push([e.date,n,r.foodName,String(r.servingG),String(r.calories),String(r.proteinG),String(r.carbsG),String(r.fatG),String(r.fiberG),String(e.waterMl)])})})}),R(t.map(e=>e.map(e=>`"${e.replace(/"/g,`""`)}"`).join(`,`)).join(`
+`),`liftos-nutrition-${I()}.csv`,`text/csv`)}async function P(e){let[t,n,r,i,a]=await Promise.all([_.workouts.orderBy(`date`).toArray(),_.weightLogs.orderBy(`date`).toArray(),_.measurements.orderBy(`date`).toArray(),_.habitLogs.orderBy(`date`).toArray(),_.habits.toArray()]),o=t.filter(e=>e.date>=L(30)),s=o.reduce((e,t)=>e+t.totalVolumeKg,0),c=o.length?Math.round(o.reduce((e,t)=>e+(t.durationSec??0),0)/o.length/60):0,l=n[0]?.weightKg??e.weightKg,u=n[n.length-1]?.weightKg??e.weightKg,d=Math.round((u-l)*10)/10,f=i.filter(e=>e.date>=L(30)),p=f.length&&a.length?Math.round(f.reduce((e,t)=>e+a.filter(e=>t.entries.find(t=>t.habitId===e.id)?.completed).length/a.length,0)/f.length*100):0,m=`<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<title>LiftOS Progress Report</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; color: #09090b; padding: 40px; max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 28px; font-weight: 900; letter-spacing: -0.5px; }
+  h2 { font-size: 16px; font-weight: 700; margin: 28px 0 12px; color: #3f3f46; text-transform: uppercase; letter-spacing: 0.5px; }
+  .header { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #09090b; padding-bottom: 16px; margin-bottom: 24px; }
+  .subtitle { font-size: 13px; color: #71717a; margin-top: 4px; }
+  .badge { display: inline-block; background: #6366f1; color: white; font-size: 11px; font-weight: 700; padding: 2px 10px; border-radius: 99px; }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 16px 0; }
+  .stat { background: #f4f4f5; border-radius: 12px; padding: 16px; text-align: center; }
+  .stat-value { font-size: 28px; font-weight: 900; line-height: 1; }
+  .stat-label { font-size: 10px; color: #71717a; margin-top: 4px; text-transform: uppercase; letter-spacing: 0.5px; }
+  .sessions { margin-top: 8px; }
+  .session { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid #f4f4f5; font-size: 13px; }
+  .session-name { font-weight: 600; }
+  .session-meta { color: #71717a; font-size: 12px; }
+  .positive { color: #10b981; }
+  .negative { color: #ef4444; }
+  .footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #e4e4e7; font-size: 11px; color: #a1a1aa; display: flex; justify-content: space-between; }
+  @media print { body { padding: 24px; } }
+</style>
+</head>
+<body>
+<div class="header">
+  <div>
+    <h1>Progress Report</h1>
+    <p class="subtitle">Generated ${new Date().toLocaleDateString(`en-US`,{weekday:`long`,year:`numeric`,month:`long`,day:`numeric`})}</p>
+  </div>
+  <div style="text-align:right">
+    <p style="font-weight:700;font-size:18px">${e.name}</p>
+    <p class="subtitle">Goal: ${e.goal.replace(/_/g,` `)}</p>
+    <span class="badge">LiftOS</span>
+  </div>
+</div>
+
+<h2>30-Day Summary</h2>
+<div class="grid">
+  <div class="stat">
+    <div class="stat-value">${o.length}</div>
+    <div class="stat-label">Workouts</div>
+  </div>
+  <div class="stat">
+    <div class="stat-value">${Math.round(s/1e3)}t</div>
+    <div class="stat-label">Volume Lifted</div>
+  </div>
+  <div class="stat">
+    <div class="stat-value">${c}m</div>
+    <div class="stat-label">Avg Session</div>
+  </div>
+  <div class="stat">
+    <div class="stat-value">${p}%</div>
+    <div class="stat-label">Habit Rate</div>
+  </div>
+</div>
+
+<h2>Body Composition</h2>
+<div class="grid" style="grid-template-columns: repeat(3, 1fr)">
+  <div class="stat">
+    <div class="stat-value">${u}</div>
+    <div class="stat-label">Current Weight (kg)</div>
+  </div>
+  <div class="stat">
+    <div class="stat-value ${d<0?`positive`:d>0?`negative`:``}">${d>0?`+`:``}${d}</div>
+    <div class="stat-label">Change (kg)</div>
+  </div>
+  <div class="stat">
+    <div class="stat-value">${e.targetWeightKg}</div>
+    <div class="stat-label">Target (kg)</div>
+  </div>
+</div>
+
+<h2>Recent Workouts</h2>
+<div class="sessions">
+  ${o.slice(-10).reverse().map(e=>`
+  <div class="session">
+    <div>
+      <div class="session-name">${e.name}</div>
+      <div class="session-meta">${e.date} · ${e.exercises.length} exercises</div>
+    </div>
+    <div style="text-align:right">
+      <div style="font-weight:700">${Math.round(e.totalVolumeKg).toLocaleString()} kg</div>
+      <div class="session-meta">${e.durationSec?Math.round(e.durationSec/60)+`m`:`—`}</div>
+    </div>
+  </div>`).join(``)}
+</div>
+
+<div class="footer">
+  <span>LiftOS — Personal Fitness Operating System</span>
+  <span>${e.name} · ${new Date().toLocaleDateString()}</span>
+</div>
+</body>
+</html>`,h=window.open(``,`_blank`);h&&(h.document.write(m),h.document.close(),setTimeout(()=>h.print(),500))}async function F(){await Promise.all([_.users.clear(),_.workouts.clear(),_.nutritionLogs.clear(),_.weightLogs.clear(),_.measurements.clear(),_.habitLogs.clear(),_.recoveryLogs.clear(),_.habits.clear(),_.challenges.clear()])}function I(){return new Date().toISOString().slice(0,10)}function L(e){let t=new Date;return t.setDate(t.getDate()-e),t.toISOString().slice(0,10)}function R(e,t,n){let r=new Blob([e],{type:n}),i=URL.createObjectURL(r),a=document.createElement(`a`);a.href=i,a.download=t,a.click(),URL.revokeObjectURL(i)}var z=l();function B({label:e}){return(0,z.jsx)(`p`,{className:`text-[10px] font-semibold uppercase tracking-widest text-[--color-text-tertiary] px-1 pt-2 pb-1`,children:e})}function V({icon:e,label:n,subtitle:r,right:i,onClick:a,danger:o=!1}){return(0,z.jsxs)(`button`,{onClick:a,disabled:!a,className:d(`w-full flex items-center gap-3 px-4 py-3.5 text-left transition-all`,a&&`hover:bg-[--color-subtle] active:bg-[--color-subtle]`,o&&`text-[--color-danger]`,!a&&`cursor-default`),children:[(0,z.jsx)(`span`,{className:d(`w-8 h-8 rounded-[--radius-md] flex items-center justify-center shrink-0`,o?`bg-[--color-danger-dim] text-[--color-danger]`:`bg-[--color-subtle] text-[--color-text-secondary]`),children:e}),(0,z.jsxs)(`div`,{className:`flex-1 min-w-0`,children:[(0,z.jsx)(`p`,{className:d(`text-sm font-medium`,o?`text-[--color-danger]`:`text-[--color-text-primary]`),children:n}),r&&(0,z.jsx)(`p`,{className:`text-xs text-[--color-text-tertiary] mt-0.5`,children:r})]}),i??(a&&(0,z.jsx)(t,{size:14,className:`text-[--color-text-tertiary] shrink-0`}))]})}function H({open:e,onClose:t}){let n=u(e=>e.profile),r=u(e=>e.updateProfile),[i,a]=(0,A.useState)(n?.name??``),[o,s]=(0,A.useState)(n?.age??25);return(0,z.jsx)(y,{open:e,onClose:t,title:`Edit Profile`,size:`sm`,children:(0,z.jsxs)(`div`,{className:`space-y-4`,children:[(0,z.jsx)(x,{label:`Name`,value:i,onChange:e=>a(e.target.value)}),(0,z.jsx)(x,{label:`Age`,type:`number`,inputMode:`numeric`,value:o,onChange:e=>s(Number(e.target.value))}),(0,z.jsx)(m,{fullWidth:!0,size:`lg`,onClick:()=>{r({name:i,age:o}),p.success(`Profile updated`),t()},disabled:!i.trim(),children:`Save Changes`})]})})}function U({open:e,onClose:t}){let n=u(e=>e.profile),r=u(e=>e.updateProfile),[i,a]=(0,A.useState)(n?.goal??`general_fitness`),[o,s]=(0,A.useState)(n?.targetWeightKg??70),[c,l]=(0,A.useState)(n?.workoutDaysPerWeek??4),[d,f]=(0,A.useState)(n?.sleepTargetHours??7),[h,g]=(0,A.useState)(Math.round((n?.waterTargetMl??2500)/500)*500);return(0,z.jsx)(y,{open:e,onClose:t,title:`Goals & Targets`,size:`sm`,children:(0,z.jsxs)(`div`,{className:`space-y-4`,children:[(0,z.jsx)(b,{label:`Fitness Goal`,value:i,onChange:e=>a(e.target.value),options:[{value:`fat_loss`,label:`Fat Loss`},{value:`lean_bulk`,label:`Lean Bulk`},{value:`muscle_gain`,label:`Muscle Gain`},{value:`recomposition`,label:`Body Recomposition`},{value:`strength`,label:`Strength`},{value:`general_fitness`,label:`General Fitness`},{value:`maintenance`,label:`Maintenance`},{value:`endurance`,label:`Endurance`}]}),(0,z.jsx)(x,{label:`Target Weight (kg)`,type:`number`,inputMode:`decimal`,value:o,onChange:e=>s(Number(e.target.value))}),(0,z.jsxs)(`div`,{className:`grid grid-cols-3 gap-3`,children:[(0,z.jsx)(x,{label:`Workout Days`,type:`number`,value:c,onChange:e=>l(Number(e.target.value)),hint:`per week`}),(0,z.jsx)(x,{label:`Sleep Target`,type:`number`,step:.5,value:d,onChange:e=>f(Number(e.target.value)),hint:`hours`}),(0,z.jsx)(x,{label:`Water Target`,type:`number`,step:250,value:h,onChange:e=>g(Number(e.target.value)),hint:`ml`})]}),(0,z.jsx)(m,{fullWidth:!0,size:`lg`,onClick:()=>{r({goal:i,targetWeightKg:o,workoutDaysPerWeek:c,sleepTargetHours:d,waterTargetMl:h}),p.success(`Goals updated`,`Macro targets recalculated`),t()},children:`Save Goals`})]})})}function W({open:e,onClose:t}){let n=h(),r=u(e=>e.clearProfile),[i,a]=(0,A.useState)(``);return(0,z.jsx)(y,{open:e,onClose:t,title:`Clear All Data`,size:`sm`,children:(0,z.jsxs)(`div`,{className:`space-y-4`,children:[(0,z.jsxs)(`p`,{className:`text-sm text-[--color-text-secondary]`,children:[`This will permanently delete `,(0,z.jsx)(`strong`,{className:`text-[--color-danger]`,children:`all`}),` your data — workouts, nutrition logs, body stats, habits, and your profile. This cannot be undone.`]}),(0,z.jsx)(x,{label:`Type "DELETE" to confirm`,value:i,onChange:e=>a(e.target.value),placeholder:`DELETE`}),(0,z.jsx)(m,{variant:`danger`,fullWidth:!0,size:`lg`,disabled:i!==`DELETE`,onClick:async()=>{await F(),r(),n(`/onboarding`,{replace:!0})},children:`Delete Everything`})]})})}function G(){let e=u(e=>e.profile),t=u(e=>e.updateProfile),n=e?.theme??`dark`;return(0,z.jsx)(`div`,{className:`flex gap-2 px-4 py-2`,children:[{value:`dark`,icon:(0,z.jsx)(c,{size:16}),label:`Dark`},{value:`light`,icon:(0,z.jsx)(O,{size:16}),label:`Light`},{value:`system`,icon:(0,z.jsx)(T,{size:16}),label:`System`}].map(e=>(0,z.jsxs)(`button`,{onClick:()=>{t({theme:e.value});let n=document.documentElement;if(e.value===`system`){let e=window.matchMedia(`(prefers-color-scheme: dark)`).matches;n.classList.toggle(`light`,!e)}else n.classList.toggle(`light`,e.value===`light`)},className:d(`flex-1 flex items-center justify-center gap-1.5 h-9 rounded-[--radius-lg] text-xs font-semibold transition-all`,n===e.value?`bg-[--color-brand] text-white`:`bg-[--color-subtle] text-[--color-text-secondary] border border-[--color-border]`),children:[e.icon,e.label]},e.value))})}function K(){let e=u(e=>e.profile),t=u(e=>e.updateProfile);return(0,z.jsx)(`div`,{className:`px-4 py-3 space-y-3`,children:(0,z.jsxs)(`div`,{className:`flex items-center justify-between`,children:[(0,z.jsxs)(`div`,{children:[(0,z.jsx)(`p`,{className:`text-sm font-medium text-[--color-text-primary]`,children:`Use Imperial (lbs/ft)`}),(0,z.jsx)(`p`,{className:`text-xs text-[--color-text-tertiary]`,children:`Weight and height units`})]}),(0,z.jsx)(S,{checked:e?.weightUnit===`lbs`,onChange:e=>t({weightUnit:e?`lbs`:`kg`,heightUnit:e?`ft`:`cm`,measurementUnit:e?`in`:`cm`})})]})})}function q(){let e=u(e=>e.profile),[t,n]=(0,A.useState)(null),r=async(e,t)=>{n(e);try{await t(),p.success(`Export ready`,`File downloaded successfully`)}catch{p.error(`Export failed`,`Something went wrong`)}finally{n(null)}};return(0,z.jsxs)(`div`,{children:[(0,z.jsx)(V,{icon:(0,z.jsx)(w,{size:16}),label:`Progress Report (PDF)`,subtitle:`Printable 30-day summary`,onClick:()=>e&&r(`pdf`,()=>P(e)),right:t===`pdf`?(0,z.jsx)(`span`,{className:`text-xs text-[--color-text-tertiary]`,children:`...`}):void 0}),(0,z.jsx)(V,{icon:(0,z.jsx)(k,{size:16}),label:`Workout Log (CSV)`,subtitle:`All sessions, exercises, and sets`,onClick:()=>r(`csv-workouts`,M),right:t===`csv-workouts`?(0,z.jsx)(`span`,{className:`text-xs text-[--color-text-tertiary]`,children:`...`}):void 0}),(0,z.jsx)(V,{icon:(0,z.jsx)(k,{size:16}),label:`Nutrition Log (CSV)`,subtitle:`All meals and macros`,onClick:()=>r(`csv-nutrition`,N),right:t===`csv-nutrition`?(0,z.jsx)(`span`,{className:`text-xs text-[--color-text-tertiary]`,children:`...`}):void 0}),(0,z.jsx)(V,{icon:(0,z.jsx)(C,{size:16}),label:`Full Backup (JSON)`,subtitle:`Complete data export for transfer or restore`,onClick:()=>r(`json`,j),right:t===`json`?(0,z.jsx)(`span`,{className:`text-xs text-[--color-text-tertiary]`,children:`...`}):void 0})]})}function J(){let e=u(e=>e.profile),[t,c]=(0,A.useState)(!1),[l,d]=(0,A.useState)(!1),[f,p]=(0,A.useState)(!1);return(0,z.jsxs)(s,{title:`Settings`,noPadding:!0,children:[(0,z.jsx)(`div`,{className:`px-4 pt-6 pb-2`,children:(0,z.jsx)(`h1`,{className:`text-2xl font-black text-[--color-text-primary] tracking-tight`,children:`Settings`})}),(0,z.jsx)(a.div,{initial:{opacity:0,y:8},animate:{opacity:1,y:0},className:`mx-4 mb-4`,children:(0,z.jsxs)(v,{variant:`glass`,className:`p-4`,children:[(0,z.jsxs)(`div`,{className:`flex items-center gap-4`,children:[(0,z.jsx)(n,{name:e?.name??`A`,size:`xl`}),(0,z.jsxs)(`div`,{className:`flex-1 min-w-0`,children:[(0,z.jsx)(`h2`,{className:`text-lg font-black text-[--color-text-primary] truncate`,children:e?.name??`Athlete`}),(0,z.jsxs)(`p`,{className:`text-sm text-[--color-text-secondary] mt-0.5 capitalize`,children:[e?.goal?.replace(/_/g,` `),` · `,e?.experience]}),(0,z.jsxs)(`p`,{className:`text-xs text-[--color-text-tertiary] mt-0.5`,children:[e?.weightKg,`kg · `,e?.heightCm,`cm · Age `,e?.age]})]})]}),(0,z.jsx)(m,{size:`sm`,variant:`outline`,fullWidth:!0,className:`mt-3`,icon:(0,z.jsx)(o,{size:14}),onClick:()=>c(!0),children:`Edit Profile`})]})}),(0,z.jsxs)(`div`,{className:`space-y-1`,children:[(0,z.jsxs)(`div`,{className:`surface-card mx-4 overflow-hidden divide-y divide-[--color-border]`,children:[(0,z.jsx)(B,{label:`Profile`}),(0,z.jsx)(V,{icon:(0,z.jsx)(o,{size:16}),label:`Edit Profile`,subtitle:`Name, age`,onClick:()=>c(!0)}),(0,z.jsx)(V,{icon:(0,z.jsx)(r,{size:16}),label:`Goals & Targets`,subtitle:`Goal, target weight, workout days`,onClick:()=>d(!0)})]}),(0,z.jsxs)(`div`,{className:`surface-card mx-4 overflow-hidden divide-y divide-[--color-border]`,children:[(0,z.jsx)(B,{label:`Appearance`}),(0,z.jsxs)(`div`,{children:[(0,z.jsxs)(`div`,{className:`px-4 py-3`,children:[(0,z.jsx)(`p`,{className:`text-sm font-medium text-[--color-text-primary]`,children:`Theme`}),(0,z.jsx)(`p`,{className:`text-xs text-[--color-text-tertiary] mt-0.5`,children:`Choose your preferred look`})]}),(0,z.jsx)(G,{})]}),(0,z.jsx)(K,{})]}),(0,z.jsxs)(`div`,{className:`surface-card mx-4 overflow-hidden divide-y divide-[--color-border]`,children:[(0,z.jsx)(B,{label:`Export Data`}),(0,z.jsx)(q,{})]}),(0,z.jsxs)(`div`,{className:`surface-card mx-4 overflow-hidden divide-y divide-[--color-border]`,children:[(0,z.jsx)(B,{label:`About`}),(0,z.jsx)(V,{icon:(0,z.jsx)(D,{size:16}),label:`Privacy`,subtitle:`All data stays on your device`,right:(0,z.jsx)(`span`,{className:`text-[10px] text-[--color-success] font-semibold bg-[--color-success-dim] px-2 h-5 rounded-full flex items-center`,children:`100% Local`})}),(0,z.jsx)(V,{icon:(0,z.jsx)(E,{size:16}),label:`App Version`,subtitle:`LiftOS v1.0.0`,right:(0,z.jsx)(`span`,{className:`text-xs text-[--color-text-tertiary]`,children:`1.0.0`})})]}),(0,z.jsxs)(`div`,{className:`surface-card mx-4 mb-8 overflow-hidden divide-y divide-[--color-border]`,children:[(0,z.jsx)(B,{label:`Danger Zone`}),(0,z.jsx)(V,{icon:(0,z.jsx)(i,{size:16}),label:`Clear All Data`,subtitle:`Delete everything and start fresh`,onClick:()=>p(!0),danger:!0})]})]}),(0,z.jsx)(H,{open:t,onClose:()=>c(!1)}),(0,z.jsx)(U,{open:l,onClose:()=>d(!1)}),(0,z.jsx)(W,{open:f,onClose:()=>p(!1)})]})}export{J as default};
